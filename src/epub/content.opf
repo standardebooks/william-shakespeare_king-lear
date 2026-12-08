@@ -57,6 +57,8 @@
 		<meta property="group-position" refines="#collection-1">19</meta>
 		<meta id="collection-2" property="belongs-to-collection">Encyclopædia Britannica’s Great Books of the Western World</meta>
 		<meta property="collection-type" refines="#collection-2">set</meta>
+		<meta id="collection-3" property="belongs-to-collection">Bokklubben World Library</meta>
+		<meta property="collection-type" refines="#collection-3">set</meta>
 		<meta property="schema:abstract">An aging king divides his kingdom between his two eldest daughters, slighting the third, and comes to bitterly regret his decision.</meta>
 		<dc:description>
 			&lt;p&gt;&lt;i&gt;King Lear&lt;/i&gt; is a tragedy by &lt;a href="https://standardebooks.org/ebooks/william-shakespeare"&gt;Shakespeare&lt;/a&gt;, written about 1605 or 1606. Shakespeare based it on the legendary King Leir of the Britons, whose story is outlined in Geoffrey of Monmouth’s pseudohistorical &lt;i&gt;History of the Kings of Britain&lt;/i&gt; (written in about 1136).&lt;/p&gt;
